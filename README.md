@@ -8,7 +8,7 @@ operator host. It is intentionally on a backup branch, not on `main`.
 | Path | What it is |
 |---|---|
 | `bundles/airsim-client.bundle` | Full `LittleNineTails/AirSIM` local source/history, including remote-tracking branches and tags |
-| `bundles/airsim-mu300.bundle` | Full `LittleNineTails/airsim-mu300` source/history and tags |
+| `bundles/airsim-mu300.bundle` | Full `LittleNineTails/airsim-mu300` source/history and tags, **including R30 and the recovered R31 tag** |
 | `bundles/airsim-mu300-6.18.bundle` | Full 6.18 kernel/DSP adaptation repo, all 8 branches |
 | `bundles/airsim-voble-mu300.bundle` | Full VoBLE gateway repo |
 | `artifacts/airsim-ipa/` | Two unsigned iOS IPAs (0.9.8 build 208) |
@@ -58,6 +58,10 @@ git -C airsim-client-restored push fork --tags
 - All local branches and tags were pushed to the existing LittleNineTails forks.
 - The AirSIM server upstream `kai-wu-cortex/airsim-mu300` currently returns 404.
   The local fork `LittleNineTails/airsim-mu300` and its tags remain available.
+- Recovered R31 source: tag `v0.1.0-r31`, commit `f479d547a5e099be1c7b9fe488acf69ed1d4b09c`
+  (tag object `47ff3b6af2ffc9fc86b77d938902a7dd749ec630`, tag message
+  `R31 · U30 Air development preview`, 2026-12-18). It is now also pushed to
+  `LittleNineTails/airsim-mu300`.
 - The AirSIM client upstream `kai-wu-cortex/AirSIM` still returns 200.
 - The fork's R30 tag exists, but it has no release assets; the historical
   one-line installer URLs therefore cannot be used as-is.
@@ -68,7 +72,7 @@ git -C airsim-client-restored push fork --tags
   provisioning profiles, and APNs configuration.
 - `docs/u30air-airsim-刷机教程.md` describes the older
   `v2026.10.30.1` / R27 route; it is included for historical recovery, not as the
-  current 6.18.67/R30 deployment procedure.
+  current 6.18.67/R30 or R31 deployment procedure.
 - The device tree is a file-level snapshot, not an `apk` package. Prefer building
   an APK from the backed-up R30 source when installing on another device.
 - User data, modem calibration, IMEI, pairing keys, Tailscale state and Relay

@@ -17,9 +17,14 @@ signing/APNs/Relay resources.
 - Two unsigned iOS IPAs.
 - The local flashing tutorial (historical).
 
-It does **not** contain the original R30 `.apk` release package, because the
-upstream `kai-wu-cortex/airsim-mu300` repository is now 404 and the LittleNineTails
-fork has no release assets. Build an APK from the backed-up R30 source, or use
+The recovered R31 source is included as tag `v0.1.0-r31`, commit
+`f479d547a5e099be1c7b9fe488acf69ed1d4b09c`. It adds guarded 5.4 charging
+controls and 6.18.67 DSP support. Like R30, it has no release assets in the
+surviving forks; build an APK from source.
+
+It does **not** contain the original R30 or R31 `.apk` release packages, because
+the upstream `kai-wu-cortex/airsim-mu300` repository is now 404 and the surviving
+forks have no release assets. Build an APK from the backed-up source, or use
 the file-level device tree only as a last-resort recovery copy.
 
 ## Tested current combination
@@ -46,8 +51,8 @@ OpenWrt 25.12.6 base and the same boot/root preparation.
    `artifacts/kernel/mu300-kernel-6.18-ntc-avg-online.tar.gz`, plus the matching
    `ump9620-tcpc.ko` and audio modules from
    `artifacts/kernel-6.18.67-audio/`.
-3. Install the R30 server package. Because no official `.apk` is in the backup,
-   rebuild it from `airsim-mu300` R30 source, or restore the file-level device
+3. Install the R30/R31 server package. Because no official `.apk` is in the backup,
+   rebuild it from `airsim-mu300` R30/R31 source, or restore the file-level device
    tree only as a controlled recovery procedure. The tree is not an `apk`.
 4. Configure AirSIM on the new unit and generate a **new pairing code**.
 5. Rebuild/sign the iOS app with your own Team/Bundle ID, or re-sign the unsigned
