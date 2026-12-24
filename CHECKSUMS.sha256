@@ -1,0 +1,16 @@
+9393d5c4f887ea24d5deef828fe05416eeb8baf6fe39e2c688b85f70a6b7eee7  ./artifacts/airsim-ipa/AirSIM-iOS-0.9.8-208-full-unsigned.ipa
+d6e6d3cd39c1c2496f3f7b00cdd5dd3234bb3411355528b1e1345a2267b7ca0f  ./artifacts/airsim-ipa/AirSIM-iOS-0.9.8-208-sideload-unsigned.ipa
+4dd8d8175a51e0ef2524ba9e9104dab27e60708425ff7e57166f620260b0084e  ./artifacts/kernel-6.18.67-audio/6.18.67-audio-modules.tar.gz
+0f9044e5c17279d56fa5a21d437605af3c5ab4ec2540d94ba09e55275d306543  ./artifacts/kernel-6.18.67-audio/KIT
+e3977399ee0542d31220f32ab8a42b11bdbc235077d57a1d126681281fa59fb1  ./artifacts/kernel-6.18.67-audio/SHA256SUMS
+327705831deb233ca04cb09622477ef0396048a1e2a8f43b36665f63a2230f9e  ./artifacts/kernel-6.18.67-audio/ump9620-tcpc.ko
+b52587a544839d23de60f7236e261adc837b98f508264236b742da34d96af03e  ./artifacts/kernel/mu300-kernel-6.18-ntc-avg-online.tar.gz
+9b418417441ae5942cc2ddf8a3e089172b9af336713aa8db092e56c705835c68  ./bundles/airsim-client.bundle
+d05b0369ebee64b85ffa5b946295593024a624397dde234db99f6b3d77e93e2b  ./bundles/airsim-mu300-6.18.bundle
+4117bba049ed84d552503b9af1578a1634e4adae6cdd62dcd45859438c2f0e71  ./bundles/airsim-mu300.bundle
+f9488d17c7cb79e32f62e9ff954a2b6bf42d52392d93a74a523c44af51e0682f  ./bundles/airsim-voble-mu300.bundle
+dd94d7bb17c2df57ad2518221b8705c9797bf92822bd6751e681b287cca1e1f7  ./device/airsim-r30-device-tree.tar.gz
+6f072cc707cf759bc25ebd0d1f06698e1cd404c0dce9b603227839d3f918f65d  ./device/airsim-r30-package-files.txt
+faf4371f985a2f5547a5def4624e58e2b0339671baf0ba76c086d6a6321eaa22  ./docs/u30air-airsim-刷机教程.md
+dc2d2ada7d2f9d2bb5f9f22ad0449734e98aad5b9779a78b07e7e52a40042e80  ./README.md
+c37a7cabda6aced501549a479846f46207d9770b7f4ebfafd3a206697b303d19  ./REDEPLOY_ASSESSMENT.md
