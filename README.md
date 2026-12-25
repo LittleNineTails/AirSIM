@@ -10,7 +10,7 @@ operator host. It is intentionally on a backup branch, not on `main`.
 | `bundles/airsim-client.bundle` | Full `LittleNineTails/AirSIM` local source/history, including remote-tracking branches and tags |
 | `bundles/airsim-mu300.bundle` | Full `LittleNineTails/airsim-mu300` source/history and tags, **including R30 and the recovered R31 tag** |
 | `bundles/airsim-mu300-6.18.bundle` | Full 6.18 kernel/DSP adaptation repo, all 8 branches |
-| `bundles/airsim-voble-mu300.bundle` | Full VoBLE gateway repo |
+| `bundles/airsim-voble-mu300.bundle` | Full VoBLE gateway repo; includes the Bluetooth-off GATT retry fix (`68db2d3`) |
 | `artifacts/airsim-ipa/` | Two unsigned iOS IPAs (0.9.8 build 208) |
 | `artifacts/kernel/mu300-kernel-6.18-ntc-avg-online.tar.gz` | U30 Air 6.18.67 AirSIM kernel build artifact |
 | `artifacts/kernel-6.18.67-audio/` | 6.18.67 audio modules + PD module + SHA256SUMS/KIT |
