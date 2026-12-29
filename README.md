@@ -9,6 +9,7 @@ operator host. It is intentionally on a backup branch, not on `main`.
 |---|---|
 | `bundles/airsim-client.bundle` | Full `LittleNineTails/AirSIM` local source/history, including remote-tracking branches and tags |
 | `bundles/airsim-mu300.bundle` | Full `LittleNineTails/airsim-mu300` source/history and tags, **including R30 and the recovered R31 tag** |
+| `bundles/airsim-mu300-community.bundle` | Full `StarryGuli/airsim-mu300-community` (main `8481a32`), community continuation with DCP charging support |
 | `bundles/airsim-mu300-6.18.bundle` | Full 6.18 kernel/DSP adaptation repo, all 8 branches |
 | `bundles/airsim-voble-mu300.bundle` | Full VoBLE gateway repo; includes the Bluetooth-off GATT retry fix (`68db2d3`) |
 | `artifacts/airsim-ipa/` | Two unsigned iOS IPAs (0.9.8 build 208) |
@@ -77,3 +78,12 @@ git -C airsim-client-restored push fork --tags
   an APK from the backed-up R30 source when installing on another device.
 - User data, modem calibration, IMEI, pairing keys, Tailscale state and Relay
   credentials are not included and must not be copied between U30 units.
+
+## Community continuation (2026-12-29)
+
+`StarryGuli/airsim-mu300-community` was cloned and backed up locally and as
+`bundles/airsim-mu300-community.bundle`. Its required main branch is also pushed
+to `LittleNineTails/airsim-mu300` as branch `community`, with tag
+`community-2026-12-26` (commit `8481a320f2d0831f1e3e6060618e7a804fed5773`).
+It shares the R31 base `f479d547a5e099be1c7b9fe488acf69ed1d4b09c` and adds
+`feat(u30): support non-PD DCP charging with guarded 2A input limits`.
